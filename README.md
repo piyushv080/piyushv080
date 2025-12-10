@@ -1,30 +1,42 @@
 # Hi, I'm Piyush! 👋
 
-## 🚀 About Me
-I'm a Developer...
+## 🚀 Professional Summary
+I am an Infrastructure Automation Developer / DevOps Engineer currently working at Sanofi (Hyderabad), focused on automating infrastructure, improving reliability, and accelerating delivery through Infrastructure as Code and orchestration. Previously, I worked at Cognizant (Bangalore) supporting multiple healthcare and life‑sciences accounts, and at HCL Technologies (Noida) on a telecom account.
 
-- 🔭 I’m currently working on cloud automation and infrastructure orchestration.
-- 🌱 I've hands-on working experience in Ansible playbook development and Powershell scripting.
-- 💻 I'm learning devops technologies mainly focus on ansible and servicenow as core technologies.
+I enjoy solving operational challenges with automation, designing repeatable infrastructure patterns, and integrating tools across the delivery lifecycle.
 
-## Tech Stack
+## 🔭 Current Focus
+- Infrastructure automation and orchestration
+- Building and maintaining Ansible playbooks and roles
+- Designing Terraform modules and IaC pipelines
+- ServiceNow development and integrations (Flow Designer / Integration Hub)
+- Cloud automation on AWS (EC2, Lambda, S3, VPC, CloudFormation, CLI)
 
-Programming: Python, Javascript
+## Key Skills
+- Programming: Python, JavaScript
+- Scripting & Templates: PowerShell, Bash, YAML
+- Infrastructure as Code: Ansible, Terraform
+- ITSM & Orchestration: ServiceNow (Developer/Admin/Integration Hub), CA Process Automation, VMware Aria Orchestrator (vRO), Microsoft System Center Orchestrator (SCORCH)
+- Cloud & Platform: AWS (EC2, Lambda, S3, VPC, CloudFormation), Linux & Windows servers
+- CI/CD & Tooling: Jenkins, Git, GitHub, REST API integrations
 
-Scripting: PowerShell, Yaml, Bash/Shell
+## Example Work I Do
+- Create idempotent Ansible playbooks and reusable roles to automate server provisioning and configuration.
+- Author Terraform modules to standardize and provision cloud resources.
+- Integrate ServiceNow with automation tools to implement ITSM-driven automation workflows.
+- Build CI/CD pipelines for infrastructure code, and implement automated testing and validation.
+- Develop PowerShell scripts and Python helpers for system automation and reporting.
 
-Infrastructure as a Code: Ansible, Terraform
+## Experience Snapshot
+- Sanofi — Infrastructure Automation Developer / DevOps Engineer (Hyderabad) — Currently focused on cloud and infra automation.
+- Cognizant — Engineer (Bangalore) — Delivered automation and solutions for healthcare & life sciences accounts.
+- HCL Technologies — Engineer (Noida) — Supported telecom account automation and operations.
 
-ITSM: ServiceNow Development, ServiceNow Administration, ServiceNow Integration Hub, ServiceNow Flow Designer
+## 🔧 Tools & Technologies
+Ansible · Terraform · ServiceNow · AWS · PowerShell · Bash · Python · Jenkins · Git · GitHub · REST APIs · vRO · SCORCH · CA Process Automation
 
-Cloud: AWS EC2, LAMBDA, S3, VPC, CLOUD FORMATION, CLI
+## 📂 Projects & Contributions
+My public projects (playbooks, modules, examples) are available in this GitHub account. Browse repositories to see sample Ansible roles and Powershell Scripts, Terraform modules, and automation patterns I maintain.
 
-Infrastructure Orchestrator: CA PROCESS AUTOMATION(ITPAM), VMWARE ARIA Orchestrator(VRO), Microsoft System Center Orchestrator(SCORCH)
-
-Other tools: Jenkins, Git, GitHub, Linux Server, Windows Server, ServiceNow Administration, REST API Integration
-
-## 🔗 Links
-[![portfolio](https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white)](https://piyushv080.com/piyushv080)
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/piyushv080/)
-[![twitter](https://img.shields.io/badge/twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/piyushv080)
-
+## 📫 Contact & Links
+- LinkedIn (best way to connect / reach out): https://www.linkedin.com/in/piyushv080/ — feel free to connect or send a message there.
