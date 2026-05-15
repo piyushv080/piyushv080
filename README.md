@@ -1,7 +1,7 @@
 # Hi, I'm Piyush! 👋
 
 ## 🚀 Professional Summary
-I am an Infrastructure Automation Developer / DevOps Engineer currently working at Sanofi (Hyderabad), focused on automating infrastructure, improving reliability, and accelerating delivery through Infrastructure as Code and orchestration. Previously, I worked at Cognizant (Bangalore) supporting multiple healthcare and life‑sciences accounts, and at HCL Technologies (Noida) on a telecom account.
+I am an Infrastructure Automation Developer / DevOps Engineer 
 
 I enjoy solving operational challenges with automation, designing repeatable infrastructure patterns, and integrating tools across the delivery lifecycle.
 
