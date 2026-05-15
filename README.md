@@ -27,11 +27,6 @@ I enjoy solving operational challenges with automation, designing repeatable inf
 - Build CI/CD pipelines for infrastructure code, and implement automated testing and validation.
 - Develop PowerShell scripts and Python helpers for system automation and reporting.
 
-## Experience Snapshot
-- Sanofi — Infrastructure Automation Developer / DevOps Engineer (Hyderabad) — Currently focused on cloud and infra automation.
-- Cognizant — Engineer (Bangalore) — Delivered automation and solutions for healthcare & life sciences accounts.
-- HCL Technologies — Engineer (Noida) — Supported telecom account automation and operations.
-
 ## 🔧 Tools & Technologies
 Ansible · Terraform · ServiceNow · AWS · PowerShell · Bash · Python · Jenkins · Git · GitHub · REST APIs · vRO · SCORCH · CA Process Automation
 
