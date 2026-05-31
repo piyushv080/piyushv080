@@ -1,37 +1,133 @@
-# Hi, I'm Piyush! 👋
+# Piyush Verma
+### Infrastructure Automation Developer · Ansible + ServiceNow + GitHub Actions
 
-## 🚀 Professional Summary
-I am an Infrastructure Automation Developer / DevOps Engineer 
+> I build the automation layer between infrastructure and ITSM —
+> so engineers ship faster and ops teams sleep better.
 
-I enjoy solving operational challenges with automation, designing repeatable infrastructure patterns, and integrating tools across the delivery lifecycle.
+5+ years delivering production automation for Fortune 500 enterprises
+in pharma, healthcare, and telecom — in GxP/SOX-regulated environments.
 
-## 🔭 Current Focus
-- Infrastructure automation and orchestration
-- Building and maintaining Ansible playbooks and roles
-- Designing Terraform modules and IaC pipelines
-- ServiceNow development and integrations (Flow Designer / Integration Hub)
-- Cloud automation on AWS (EC2, Lambda, S3, VPC, CloudFormation, CLI)
+---
 
-## Key Skills
-- Programming: Python, JavaScript
-- Scripting & Templates: PowerShell, Bash, YAML
-- Infrastructure as Code: Ansible, Terraform
-- ITSM & Orchestration: ServiceNow (Developer/Admin/Integration Hub), CA Process Automation, VMware Aria Orchestrator (vRO), Microsoft System Center Orchestrator (SCORCH)
-- Cloud & Platform: AWS (EC2, Lambda, S3, VPC, CloudFormation), Linux & Windows servers
-- CI/CD & Tooling: Jenkins, Git, GitHub, REST API integrations
+## What I Specialize In
 
-## Example Work I Do
-- Create idempotent Ansible playbooks and reusable roles to automate server provisioning and configuration.
-- Author Terraform modules to standardize and provision cloud resources.
-- Integrate ServiceNow with automation tools to implement ITSM-driven automation workflows.
-- Build CI/CD pipelines for infrastructure code, and implement automated testing and validation.
-- Develop PowerShell scripts and Python helpers for system automation and reporting.
+### 🔗 Ansible ↔ ServiceNow Integration
+End-to-end patterns connecting ServiceNow ITSM with Ansible execution —
+catalog item triggers, CMDB writeback, change lifecycle automation.
+No manual handoffs. Full audit trail.
 
-## 🔧 Tools & Technologies
-Ansible · Terraform · ServiceNow · AWS · PowerShell · Bash · Python · Jenkins · Git · GitHub · REST APIs · vRO · SCORCH · CA Process Automation
+### ☁️ Cloud Infrastructure Automation
+Agent deployment, post-migration cleanup, and server provisioning
+across Linux and Windows at scale — triggered by ITSM,
+orchestrated through CI/CD pipelines.
 
-## 📂 Projects & Contributions
-My public projects (playbooks, modules, examples) are available in this GitHub account. Browse repositories to see sample Ansible roles and Powershell Scripts, Terraform modules, and automation patterns I maintain.
+### 🛡️ Security & Compliance Automation
+GxP/SOX-compliant pipelines: GitHub → JFrog Artifactory → AAP.
+CyberArk credential retrieval. Zero hardcoded secrets.
 
-## 📫 Contact & Links
-- LinkedIn (best way to connect / reach out): https://www.linkedin.com/in/piyushv080/ — feel free to connect or send a message there.
+### 🤖 ITSM Intelligence & Self-Healing
+Event-Driven Ansible for auto-remediation. ServiceNow bots for
+recurring incident detection. Monitoring blackout coordination
+between change records and observability platforms.
+
+### 📊 CMDB Health & Data Foundation
+Completeness, Compliance, Correctness scorecards.
+Desired state auditing. Orphan/duplicate CI remediation.
+CSDM alignment for service mapping.
+
+---
+
+## Core Stack
+
+| Layer | Technologies |
+|---|---|
+| **Ansible** | AAP · AWX · EDA · Roles · Collections |
+| **ServiceNow** | Flow Designer · Integration Hub · CMDB · ITSM |
+| **GitHub Actions** | CI/CD · IaC pipelines · Approval gates |
+| **Python** | REST APIs · ServiceNow Table API · scripting |
+| **PowerShell / Bash** | Windows/Linux system automation |
+| **AWS** | EC2 · S3 · IAM · Lambda · CloudWatch · MGN |
+| **CyberArk** | Vault integration · credential retrieval |
+| **Terraform** | IaC modules · cloud provisioning |
+
+---
+
+## Automation Pipeline Pattern
+
+```
+ServiceNow Catalog Item (self-service trigger)
+          ↓
+  Flow Designer / Integration Hub
+          ↓
+     GitHub Actions
+          ↓
+   JFrog Artifactory (artifact promotion)
+          ↓
+   Ansible AAP / AWX (execution)
+          ↓
+   Target Infrastructure (Linux / Windows / Cloud)
+          ↓
+   CMDB Update + Change Request Closure
+```
+
+*GxP/SOX compliant · Full audit trail · Used in regulated production environments*
+
+---
+
+## Featured Repositories
+
+| Repository | Description |
+|---|---|
+| `snow-ansible-integration` | ServiceNow catalog → AAP trigger → CMDB writeback pattern |
+| `python_practice` | Python: query ServiceNow CMDB → generate Ansible inventory |
+| `PowerShell_Advanced_Script ` | Powershell Scripting → Incident, HealthCheckUp Request → deploy → auto-close |
+| `ansible-playbooks-development` | Reusable idempotent Ansible roles for server operations |
+
+> All repositories use personal ServiceNow developer instances and anonymized dummy infrastructure. No proprietary data.
+
+---
+
+## Background
+
+| Company | Role | Period |
+|---|---|---|
+| **Sanofi** | Automation Center of Excellence | 2025 → Present |
+| **Cognizant** | Tech Lead · 5-engineer team | 2024 → 2025 |
+| **HCLTech** | Cloud Autonomics CoE | 2021 → 2024 |
+
+**Clients served:** Clario · Medtronic · Lululemon · Zoetis · Proximus
+
+---
+
+## Certifications & Credentials
+
+| Issuer | Credentials |
+|---|---|
+| **ServiceNow** | CSA · CAD · Integration Hub · Flow Designer · CMDB Health |
+| **Red Hat** | Ansible Automation Ascend Certified |
+| **AWS** | Certified Cloud Practitioner |
+
+---
+
+## I Write About
+
+- Ansible + ServiceNow integration patterns
+- GxP/SOX-compliant automation pipelines
+- CMDB health and data quality
+- Infrastructure automation at enterprise scale
+
+**Follow on LinkedIn for weekly posts → [linkedin.com/in/piyushv080](https://linkedin.com/in/piyushv080)**
+
+---
+
+## Connect
+
+| | |
+|---|---|
+| 💼 **LinkedIn** | [linkedin.com/in/piyushv080](https://linkedin.com/in/piyushv080) |
+| 📧 **Email** | piyushv080@gmail.com |
+| 🐙 **GitHub** | [github.com/piyushv080](https://github.com/piyushv080) |
+
+---
+
+*All code in this GitHub account is written independently on personal development environments. No proprietary or employer code is published here.*
