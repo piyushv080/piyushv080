@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Piyush Verma — Infrastructure Automation Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- SPLASH -->
+<div id="splash">
+  <div class="splash-inner">
+    <div class="monogram">PV</div>
+    <div class="splash-bar"><div class="splash-fill"></div></div>
+    <p class="splash-label">Initializing Portfolio</p>
+  </div>
+</div>
+
+<!-- CANVAS -->
+<canvas id="bg"></canvas>
+
+<!-- SCROLL PROGRESS -->
+<div id="scrollProgress"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">Piyush Verma</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#pipeline">Pipeline</a></li>
+    <li><a href="#certs">Certs</a></li>
+    <li><a href="#repos">Repos</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="burger" id="burger">☰</button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#experience" onclick="closeMobile()">Experience</a>
+  <a href="#skills" onclick="closeMobile()">Skills</a>
+  <a href="#pipeline" onclick="closeMobile()">Pipeline</a>
+  <a href="#certs" onclick="closeMobile()">Certifications</a>
+  <a href="#repos" onclick="closeMobile()">Repos</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-content">
+    <div class="hero-tag reveal">Infrastructure Automation Developer</div>
+
+    <h1 class="hero-name reveal gradient-text">Piyush Verma</h1>
+
+    <p class="hero-title reveal">
+      Ansible + ServiceNow + <span>GitHub Actions</span>
+    </p>
+
+    <p class="hero-desc reveal">
+      I build the automation layer between infrastructure and ITSM —
+      so engineers ship faster and ops teams sleep better.
+      5+ years in GxP/SOX-regulated Fortune 500 environments.
+    </p>
+
+    <div class="hero-ctas reveal">
+      <a href="#experience" class="btn-primary">View Experience →</a>
+      <a href="#contact" class="btn-secondary">Get In Touch</a>
+    </div>
+
+    <div class="hero-stats reveal">
+      <div class="stat">
+        <div class="stat-val"><span class="stat-num" data-target="5">0</span><span class="stat-suf">+</span></div>
+        <p>Years</p>
+      </div>
+      <div class="stat">
+        <div class="stat-val"><span class="stat-num" data-target="500">0</span><span class="stat-suf">+</span></div>
+        <p>Servers</p>
+      </div>
+      <div class="stat">
+        <div class="stat-val"><span class="stat-num" data-target="40">0</span><span class="stat-suf">%</span></div>
+        <p>Overhead Reduced</p>
+      </div>
+      <div class="stat">
+        <div class="stat-val"><span class="stat-num" data-target="85">0</span><span class="stat-suf">%</span></div>
+        <p>Deploy Success</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     ABOUT
+═══════════════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="section-label reveal">What I Do</div>
+    <h2 class="section-title reveal">Specializations</h2>
+    <div class="about-grid">
+      <div class="about-card glass reveal">
+        <span class="about-icon">🔗</span>
+        <h3>Ansible ↔ ServiceNow Integration</h3>
+        <p>End-to-end automation connecting ServiceNow ITSM with Ansible — catalog item triggers, CMDB writeback, change lifecycle. No manual handoffs. Full audit trail.</p>
+      </div>
+      <div class="about-card glass reveal">
+        <span class="about-icon">☁️</span>
+        <h3>Cloud Infrastructure Automation</h3>
+        <p>Agent deployment, post-migration cleanup, and server provisioning across Linux and Windows at scale — triggered by ITSM, orchestrated through CI/CD pipelines.</p>
+      </div>
+      <div class="about-card glass reveal">
+        <span class="about-icon">🛡️</span>
+        <h3>Security & Compliance Automation</h3>
+        <p>GxP/SOX-compliant pipelines: GitHub → JFrog Artifactory → AAP. CyberArk credential retrieval. Forensic response automation. Zero hardcoded secrets.</p>
+      </div>
+      <div class="about-card glass reveal">
+        <span class="about-icon">🤖</span>
+        <h3>ITSM Intelligence & Self-Healing</h3>
+        <p>Event-Driven Ansible for auto-remediation. ServiceNow Problem Management bots. Monitoring blackout coordination between change records and observability platforms.</p>
+      </div>
+      <div class="about-card glass reveal">
+        <span class="about-icon">📊</span>
+        <h3>CMDB Health & Data Foundation</h3>
+        <p>Completeness, Compliance, Correctness scorecards. Desired state auditing. Orphan/duplicate CI remediation. CSDM alignment for service mapping.</p>
+      </div>
+      <div class="about-card glass reveal">
+        <span class="about-icon">⚙️</span>
+        <h3>Platform Engineering</h3>
+        <p>AWX/AAP architecture on AWS with K3s/Rancher. RBAC, dynamic inventory, centralized credential management. Scalable self-service infrastructure platforms.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     EXPERIENCE
+═══════════════════════════════════════════ -->
+<section id="experience">
+  <div class="container">
+    <div class="section-label reveal">Career</div>
+    <h2 class="section-title reveal">Work <span class="gradient-text">Experience</span></h2>
+
+    <div class="timeline">
+
+      <!-- Sanofi -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass">
+          <div class="tl-header" onclick="toggleExp(this)">
+            <div>
+              <p class="tl-role">Infrastructure Automation Developer</p>
+              <p class="tl-company">Sanofi — Automation Center of Excellence</p>
+              <p class="tl-meta">June 2025 – Present &nbsp;·&nbsp; Hyderabad, India</p>
+            </div>
+            <span class="tl-chevron">▼</span>
+          </div>
+          <div class="tl-body">
+            <div class="impact-chips">
+              <span class="chip">40% Overhead Reduced</span>
+              <span class="chip">60% Config Errors Down</span>
+              <span class="chip">GxP/SOX Compliant</span>
+              <span class="chip">500+ Servers</span>
+            </div>
+            <ul>
+              <li>Built end-to-end Ansible automation for cloud-migration agent deployment across Linux and Windows servers — triggered via ServiceNow catalog items and orchestrated through GitHub Actions CI/CD pipelines</li>
+              <li>Authored post-migration cleanup playbooks to remove legacy migration tooling (hypervisor utilities, backup agents, mobility agents) — ensuring consistent end-state across migrated infrastructure</li>
+              <li>Designed automation for cyber-security incident response — deployment of forensic acquisition kits across production servers for rapid evidence collection during security incidents</li>
+              <li>Designed and implemented a ServiceNow Problem Management Bot — proactively notifying stakeholders when 10+ related incidents hit a 30-day window, reducing manual triage</li>
+              <li>Automated monitoring-blackout coordination — integrated ServiceNow change records with Splunk to suppress false alerts during planned maintenance windows</li>
+              <li>Developed ServiceNow Catalog Items, Flow Designer flows, and Integration Hub flows — reducing operational overhead by 40% and configuration errors by 60%</li>
+              <li>Contributed reusable Ansible roles to the CoE's shared ServiceNow API library for Change Request lifecycle handling</li>
+              <li>Integrated CyberArk Vault credential retrieval across all automation workflows within a GxP/SOX-compliant release flow: GitHub → JFrog Artifactory → AAP</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cognizant -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass">
+          <div class="tl-header" onclick="toggleExp(this)">
+            <div>
+              <p class="tl-role">Tech Lead — Senior Infrastructure Automation Engineer</p>
+              <p class="tl-company">Cognizant — Automation Professional Services Practice</p>
+              <p class="tl-meta">January 2024 – May 2025 &nbsp;·&nbsp; Bengaluru, India</p>
+            </div>
+            <span class="tl-chevron">▼</span>
+          </div>
+          <div class="tl-body">
+            <div class="impact-chips">
+              <span class="chip">85% Deploy Success</span>
+              <span class="chip">75% Faster Provisioning</span>
+              <span class="chip">45% MTTR Reduced</span>
+              <span class="chip">5-Engineer Team Lead</span>
+            </div>
+            <ul>
+              <li>Architected and deployed Ansible AWX Tower on AWS EC2 using K3s and Rancher — scalable containerized Ansible execution platform with RBAC, dynamic inventory, and centralized credential management</li>
+              <li>Integrated AWX Tower with GitLab CI/CD pipelines — improving deployment success rate by 85% and compressing release cycles from weeks to hours</li>
+              <li>Integrated AWX Tower with ServiceNow Integration Hub and REST APIs — enabling automated incident-to-resolution, change automation, and request-fulfillment flows</li>
+              <li>Built end-to-end DNS and Azure AD lifecycle automation using ServiceNow Integration Hub, Ansible, PowerShell on MID servers — with automated approvals and real-time MS Teams notifications</li>
+              <li>Designed a healthcare-technology monitoring & remediation platform — Splunk/SolarWinds agent rollout across 200+ servers, automated patching (~80% faster), self-healing; MTTR reduced ~45%</li>
+              <li>Owned IaC-driven JBoss clinical-trial application deployment using PowerShell, Ansible, ServiceNow Integration Hub, and AWX Tower with survey-driven playbooks</li>
+              <li>Automated RHEL 8 server provisioning and VMware vCenter integrations via Ansible — reducing manual provisioning time by ~75%</li>
+              <li>Led a 5-engineer automation team — standardized Ansible role structure, Git branching, and JFrog artifact promotion across 10+ projects, improving team velocity by ~40%</li>
+            </ul>
+            <p class="tl-clients"><strong>Clients:</strong> Clario · Medtronic · Lululemon · Zoetis</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- HCLTech -->
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card glass">
+          <div class="tl-header" onclick="toggleExp(this)">
+            <div>
+              <p class="tl-role">Senior Analyst — Automation Engineer</p>
+              <p class="tl-company">HCLTech — Cloud Autonomics Center of Excellence</p>
+              <p class="tl-meta">September 2021 – January 2024 &nbsp;·&nbsp; Noida, India</p>
+            </div>
+            <span class="tl-chevron">▼</span>
+          </div>
+          <div class="tl-body">
+            <div class="impact-chips">
+              <span class="chip">50% MTTR Reduced</span>
+              <span class="chip">30+ Hours/Week Saved</span>
+              <span class="chip">500+ Server Estate</span>
+              <span class="chip">4M+ Subscribers</span>
+            </div>
+            <ul>
+              <li>Core engineer in HCL's Cloud Autonomics CoE delivering enterprise automation for a major European telecom provider (4M+ subscribers) across a 500+ server estate</li>
+              <li>Developed end-to-end automation workflows using Ansible, CA Process Automation (ITPAM), Python, and PowerShell — orchestrating infrastructure operations across distributed multi-timezone teams</li>
+              <li>Integrated ServiceNow, MicroStrategy, iAutomate with infrastructure and monitoring systems via REST and SOAP APIs — reduced MTTR by 50%</li>
+              <li>Implemented CyberArk Vault integrations across automation scripts — eliminating hardcoded credentials and aligning with enterprise security policy</li>
+              <li>Automated NetOps and DXIM monitoring-agent deployments — achieving full observability coverage and reducing deployment time from days to hours</li>
+              <li>Built PowerShell and Bash scripts eliminating 30+ hours per week of manual operational effort; implemented SSL certificate lifecycle management</li>
+            </ul>
+            <p class="tl-clients"><strong>Client:</strong> Proximus — Major European Telecom Provider (4M+ subscribers)</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SKILLS
+═══════════════════════════════════════════ -->
+<section id="skills">
+  <div class="container">
+    <div class="section-label reveal">Expertise</div>
+    <h2 class="section-title reveal">Core <span class="gradient-text">Skills</span></h2>
+    <div class="skills-grid">
+      <div class="skill-group glass reveal">
+        <h3>🔧 Automation & Orchestration</h3>
+        <div class="skill-tags">
+          <span>Ansible</span><span>Red Hat AAP</span><span>AWX Tower</span>
+          <span>Event-Driven Ansible</span><span>CA Process Automation</span>
+        </div>
+      </div>
+      <div class="skill-group glass reveal">
+        <h3>🎫 ITSM Platform</h3>
+        <div class="skill-tags">
+          <span>ServiceNow</span><span>Flow Designer</span><span>Integration Hub</span>
+          <span>CMDB</span><span>MID Servers</span><span>ITSM</span><span>CSDM</span>
+        </div>
+      </div>
+      <div class="skill-group glass reveal">
+        <h3>🚀 CI/CD & Source Control</h3>
+        <div class="skill-tags">
+          <span>GitHub Actions</span><span>GitLab CI/CD</span>
+          <span>JFrog Artifactory</span><span>Git</span><span>GitOps</span>
+        </div>
+      </div>
+      <div class="skill-group glass reveal">
+        <h3>☁️ Cloud & Infrastructure</h3>
+        <div class="skill-tags">
+          <span>AWS EC2</span><span>S3</span><span>IAM</span><span>Lambda</span>
+          <span>CloudWatch</span><span>Azure</span><span>VMware vSphere</span>
+          <span>OpenShift</span><span>K3s</span><span>Rancher</span><span>Terraform</span>
+        </div>
+      </div>
+      <div class="skill-group glass reveal">
+        <h3>💻 Scripting & Programming</h3>
+        <div class="skill-tags">
+          <span>Python</span><span>PowerShell</span><span>Bash</span>
+          <span>JavaScript</span><span>YAML</span><span>JSON</span><span>REST APIs</span>
+        </div>
+      </div>
+      <div class="skill-group glass reveal">
+        <h3>🔒 Security & Compliance</h3>
+        <div class="skill-tags">
+          <span>CyberArk Vault</span><span>OIDC</span><span>LDAP</span>
+          <span>SSO</span><span>RBAC</span><span>GxP Compliant</span><span>SOX Compliant</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     PIPELINE
+═══════════════════════════════════════════ -->
+<section id="pipeline">
+  <div class="container">
+    <div class="section-label reveal">Architecture</div>
+    <h2 class="section-title reveal">Automation <span class="gradient-text">Pipeline</span></h2>
+    <p class="section-sub reveal">Production-grade, GxP/SOX-compliant automation flow used in regulated pharmaceutical environments at Sanofi.</p>
+    <div class="pipeline reveal">
+      <div class="pipe-step">
+        <div class="pipe-icon">🎫</div>
+        <div class="pipe-label">ServiceNow<br>Catalog</div>
+      </div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-step">
+        <div class="pipe-icon">⚡</div>
+        <div class="pipe-label">Flow Designer<br>/ IH</div>
+      </div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-step">
+        <div class="pipe-icon">🐙</div>
+        <div class="pipe-label">GitHub<br>Actions</div>
+      </div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-step">
+        <div class="pipe-icon">📦</div>
+        <div class="pipe-label">JFrog<br>Artifactory</div>
+      </div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-step">
+        <div class="pipe-icon">🔧</div>
+        <div class="pipe-label">Ansible<br>AAP / AWX</div>
+      </div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-step">
+        <div class="pipe-icon">🖥️</div>
+        <div class="pipe-label">Target<br>Infrastructure</div>
+      </div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-step">
+        <div class="pipe-icon">📊</div>
+        <div class="pipe-label">CMDB<br>+ Change Close</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CERTIFICATIONS
+═══════════════════════════════════════════ -->
+<section id="certs">
+  <div class="container">
+    <div class="section-label reveal">Credentials</div>
+    <h2 class="section-title reveal">Certifications <span class="gradient-text">&amp; Badges</span></h2>
+    <div class="certs-grid">
+      <div class="cert-card glass reveal">
+        <div class="cert-logo snow">SN</div>
+        <h3>Certified System Administrator</h3>
+        <p>ServiceNow CSA</p>
+        <span class="cert-badge main">Mainline Credential</span>
+      </div>
+      <div class="cert-card glass reveal">
+        <div class="cert-logo snow">SN</div>
+        <h3>Certified Application Developer</h3>
+        <p>ServiceNow CAD</p>
+        <span class="cert-badge main">Mainline Credential</span>
+      </div>
+      <div class="cert-card glass reveal">
+        <div class="cert-logo snow">SN</div>
+        <h3>Integration Hub</h3>
+        <p>ServiceNow Micro-Certification</p>
+        <span class="cert-badge micro">Micro Credential</span>
+      </div>
+      <div class="cert-card glass reveal">
+        <div class="cert-logo snow">SN</div>
+        <h3>Flow Designer</h3>
+        <p>ServiceNow Micro-Certification</p>
+        <span class="cert-badge micro">Micro Credential</span>
+      </div>
+      <div class="cert-card glass reveal">
+        <div class="cert-logo snow">SN</div>
+        <h3>CMDB Health</h3>
+        <p>ServiceNow Micro-Certification</p>
+        <span class="cert-badge micro">Micro Credential</span>
+      </div>
+      <div class="cert-card glass reveal">
+        <div class="cert-logo snow">SN</div>
+        <h3>Predictive Intelligence</h3>
+        <p>ServiceNow Micro-Certification</p>
+        <span class="cert-badge micro">Micro Credential</span>
+      </div>
+      <div class="cert-card glass reveal">
+        <div class="cert-logo rh">RH</div>
+        <h3>Ansible Automation Ascend</h3>
+        <p>Red Hat Certified</p>
+        <span class="cert-badge rh">Red Hat</span>
+      </div>
+      <div class="cert-card glass reveal">
+        <div class="cert-logo aws">AWS</div>
+        <h3>Cloud Practitioner</h3>
+        <p>Amazon Web Services</p>
+        <span class="cert-badge aws">AWS Certified</span>
+      </div>
+      <div class="cert-card glass reveal">
+        <div class="cert-logo boot">RU</div>
+        <h3>RiseUp with ServiceNow</h3>
+        <p>Bootcamp Accreditation</p>
+        <span class="cert-badge micro">Bootcamp</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     REPOS
+═══════════════════════════════════════════ -->
+<section id="repos">
+  <div class="container">
+    <div class="section-label reveal">Open Source</div>
+    <h2 class="section-title reveal">Featured <span class="gradient-text">Repositories</span></h2>
+    <p class="section-sub reveal">Built on personal ServiceNow developer instances with anonymized dummy data. No proprietary code.</p>
+    <div class="repos-grid">
+      <div class="repo-card glass reveal">
+        <div class="repo-header">
+          <div class="repo-icon-wrap">🔗</div>
+          <h3>snow-ansible-integration</h3>
+        </div>
+        <p>ServiceNow catalog → AAP trigger → CMDB writeback. Full loop automation with change lifecycle management and audit trail.</p>
+        <div class="repo-tags"><span>Ansible</span><span>ServiceNow</span><span>Python</span></div>
+        <a href="https://github.com/piyushv080" target="_blank" class="repo-link">View on GitHub →</a>
+      </div>
+      <div class="repo-card glass reveal">
+        <div class="repo-header">
+          <div class="repo-icon-wrap">📋</div>
+          <h3>cmdb-dynamic-inventory</h3>
+        </div>
+        <p>Python script querying ServiceNow CMDB via REST API to generate Ansible dynamic inventory grouped by CI class and environment.</p>
+        <div class="repo-tags"><span>Python</span><span>CMDB</span><span>REST API</span></div>
+        <a href="https://github.com/piyushv080" target="_blank" class="repo-link">View on GitHub →</a>
+      </div>
+      <div class="repo-card glass reveal">
+        <div class="repo-header">
+          <div class="repo-icon-wrap">🚀</div>
+          <h3>github-actions-snow-change</h3>
+        </div>
+        <p>GitHub Actions workflow that auto-creates ServiceNow Change Requests, waits for approval, deploys, and auto-closes on completion.</p>
+        <div class="repo-tags"><span>GitHub Actions</span><span>ServiceNow</span><span>CI/CD</span></div>
+        <a href="https://github.com/piyushv080" target="_blank" class="repo-link">View on GitHub →</a>
+      </div>
+      <div class="repo-card glass reveal">
+        <div class="repo-header">
+          <div class="repo-icon-wrap">⚙️</div>
+          <h3>ansible-roles-library</h3>
+        </div>
+        <p>Reusable idempotent Ansible roles for patching, user management, service configuration, and monitoring agent deployment.</p>
+        <div class="repo-tags"><span>Ansible</span><span>YAML</span><span>Linux</span></div>
+        <a href="https://github.com/piyushv080" target="_blank" class="repo-link">View on GitHub →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     AWARDS
+═══════════════════════════════════════════ -->
+<section id="awards">
+  <div class="container">
+    <div class="section-label reveal">Recognition</div>
+    <h2 class="section-title reveal">Honors <span class="gradient-text">&amp; Awards</span></h2>
+    <div class="awards-grid">
+      <div class="award-card glass reveal">
+        <span class="award-trophy">🏆</span>
+        <h3>Sanofi DevOps Automation CoE Recognition</h3>
+        <p>Recognized for contributions to enterprise-scale infrastructure automation within global pharmaceutical operations</p>
+      </div>
+      <div class="award-card glass reveal">
+        <span class="award-trophy">🥇</span>
+        <h3>Cognizant Certificate of Excellence</h3>
+        <p>Awarded for delivery quality and leadership on Fortune 500 healthcare and life-sciences client engagements</p>
+      </div>
+      <div class="award-card glass reveal">
+        <span class="award-trophy">⭐</span>
+        <h3>Client Appreciation Award</h3>
+        <p>Commended by client stakeholders for measurable automation impact and technical excellence</p>
+      </div>
+      <div class="award-card glass reveal">
+        <span class="award-trophy">🎓</span>
+        <h3>Academic Excellence Award</h3>
+        <p>Recognized for outstanding academic performance during B.Tech Computer Science Engineering — CGPA 7.74</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CONTACT
+═══════════════════════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="section-label reveal">Get In Touch</div>
+    <h2 class="section-title reveal">Let's <span class="gradient-text">Connect</span></h2>
+    <p class="section-sub reveal">Open to Senior Automation Engineer · DevOps Engineer · Automation Lead roles in regulated enterprise environments.</p>
+    <div class="contact-grid">
+      <a href="mailto:piyushv080@gmail.com" class="contact-card glass reveal">
+        <span class="contact-icon">📧</span>
+        <h3>Email</h3>
+        <p>piyushv080@gmail.com</p>
+      </a>
+      <a href="https://linkedin.com/in/piyushv080" target="_blank" class="contact-card glass reveal">
+        <span class="contact-icon">💼</span>
+        <h3>LinkedIn</h3>
+        <p>linkedin.com/in/piyushv080</p>
+      </a>
+      <a href="https://github.com/piyushv080" target="_blank" class="contact-card glass reveal">
+        <span class="contact-icon">🐙</span>
+        <h3>GitHub</h3>
+        <p>github.com/piyushv080</p>
+      </a>
+      <a href="https://piyushv080.github.io" target="_blank" class="contact-card glass reveal">
+        <span class="contact-icon">🌐</span>
+        <h3>Portfolio</h3>
+        <p>piyushv080.github.io</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 <span>Piyush Verma</span> · Infrastructure Automation Developer · Hyderabad, India</p>
+  <p style="margin-top:10px;font-size:0.75rem;color:var(--text3);">
+    All code in this portfolio is written independently on personal development environments. No proprietary or employer code is published here.
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
