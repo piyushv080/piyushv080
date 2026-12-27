@@ -50,16 +50,28 @@ flowchart LR
     G[GitHub Actions<br/>and Artifactory] -.->|tested content| A
     V[CyberArk] -.->|credentials| A
 
-    A[Ansible AAP / AWX<br/>roles and playbooks] --> T[Linux, Windows,<br/>cloud and apps]
-    T --> R[Results, close notes<br/>and audit trail]
+    A[Ansible AAP / AWX<br/>roles and playbooks]
+    A --> LIN[Linux servers]
+    A --> WIN[Windows servers]
+    A --> CLD[Cloud<br/>AWS and Azure]
+    A --> API[APIs]
+    A --> APS[Applications]
+
+    LIN --> R[Results, close notes<br/>and audit trail]
+    WIN --> R
+    CLD --> R
+    API --> R
+    APS --> R
 
     classDef start fill:#0e7490,stroke:#67e8f9,color:#ffffff
     classDef snow fill:#065f46,stroke:#34d399,color:#ffffff
     classDef run fill:#1d4ed8,stroke:#93c5fd,color:#ffffff
+    classDef target fill:#6d28d9,stroke:#c4b5fd,color:#ffffff
     classDef support fill:#334155,stroke:#94a3b8,color:#ffffff
     class SR,INC,CHG,ADH,APP start
     class F,R snow
-    class S,A,T run
+    class S,A run
+    class LIN,WIN,CLD,API,APS target
     class G,V support
 ```
 
