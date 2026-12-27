@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Piyush Verma, infrastructure and platform automation engineer. 5+ years, 500+ server estate, 5 engineers led, 30+ hours saved weekly. Automation expert. An example service request is raised, approved, automated and closed." src="assets/hero.svg" />
+<img width="100%" alt="Piyush Verma, infrastructure and platform automation engineer. 5+ years, 500+ server estate, 5 engineers led, 30+ hours saved weekly. Automation expert. Example runs show a service request, incident, change task, ad hoc job and application deployment being automated." src="assets/hero.svg?v=3" />
 
 [OpsAtlas](https://www.opsatlas.dev/) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/piyushv080) &nbsp;·&nbsp; [Email](mailto:piyushv080@gmail.com)
 
