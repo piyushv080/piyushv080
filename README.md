@@ -72,21 +72,21 @@ Right now I'm exploring the ServiceNow Fluent SDK and agentic AI for IT operatio
 
 <div align="center">
 
-**ServiceNow micro-certifications**
+<a href="https://learning.servicenow.com/lxp/en/pages/nl-public-resume?id=nl_public&amp;user=piyushv080667940"><img width="23%" alt="ServiceNow CMDB Health, Micro-certification, earned 2026" src="assets/badges/cmdb-health.svg" /></a>
+<a href="https://learning.servicenow.com/lxp/en/pages/nl-public-resume?id=nl_public&amp;user=piyushv080667940"><img width="23%" alt="ServiceNow Predictive Intelligence, Micro-certification, earned 2026" src="assets/badges/predictive-intelligence.svg" /></a>
+<a href="https://learning.servicenow.com/lxp/en/pages/nl-public-resume?id=nl_public&amp;user=piyushv080667940"><img width="23%" alt="ServiceNow Integration Hub, Micro-certification, earned 2024" src="assets/badges/integration-hub.svg" /></a>
+<a href="https://learning.servicenow.com/lxp/en/pages/nl-public-resume?id=nl_public&amp;user=piyushv080667940"><img width="23%" alt="ServiceNow Flows, Micro-certification, earned 2024" src="assets/badges/flows.svg" /></a>
+<br/><br/>
+<a href="https://www.credly.com/badges/86d006be-679a-43b5-9b2f-4241622df460"><img width="23%" alt="ServiceNow Application Developer, CAD, earned 2025" src="assets/badges/servicenow-cad.svg" /></a>
+<a href="https://www.credly.com/badges/1671f494-630a-4f10-a59b-d430052b5f84"><img width="23%" alt="ServiceNow System Administrator, CSA, earned 2024" src="assets/badges/servicenow-csa.svg" /></a>
+<a href="https://www.credly.com/badges/3998f866-79d5-4348-9bf8-2d631403e681"><img width="23%" alt="AWS Cloud Practitioner, Foundational, earned 2022" src="assets/badges/aws-cloud-practitioner.svg" /></a>
+<a href="https://www.linkedin.com/posts/piyushv080_ansible-automation-platform-activity-6976056795127525378-F0hi"><img width="23%" alt="Red Hat Ansible Ascend, Automation, earned 2022" src="assets/badges/ansible-ascend.svg" /></a>
 
-[![ServiceNow micro-certification: CMDB Health, 2026](https://img.shields.io/badge/CMDB_Health-2026-2f9e68?style=flat-square&labelColor=131b24)](https://learning.servicenow.com/lxp/en/pages/nl-public-resume?id=nl_public&user=piyushv080667940)
-[![ServiceNow micro-certification: Predictive Intelligence, 2026](https://img.shields.io/badge/Predictive_Intelligence-2026-2f9e68?style=flat-square&labelColor=131b24)](https://learning.servicenow.com/lxp/en/pages/nl-public-resume?id=nl_public&user=piyushv080667940)
-[![ServiceNow micro-certification: Integration Hub, 2024](https://img.shields.io/badge/Integration_Hub-2024-2f9e68?style=flat-square&labelColor=131b24)](https://learning.servicenow.com/lxp/en/pages/nl-public-resume?id=nl_public&user=piyushv080667940)
-[![ServiceNow micro-certification: Flows, 2024](https://img.shields.io/badge/Flows-2024-2f9e68?style=flat-square&labelColor=131b24)](https://learning.servicenow.com/lxp/en/pages/nl-public-resume?id=nl_public&user=piyushv080667940)
-
-**Also earned**
-
-[![ServiceNow Certified Application Developer, earned 2025](https://img.shields.io/badge/ServiceNow_CAD-earned_2025-2f9e68?style=flat-square&labelColor=131b24)](https://www.credly.com/badges/86d006be-679a-43b5-9b2f-4241622df460)
-[![ServiceNow Certified System Administrator, earned 2024](https://img.shields.io/badge/ServiceNow_CSA-earned_2024-2f9e68?style=flat-square&labelColor=131b24)](https://www.credly.com/badges/1671f494-630a-4f10-a59b-d430052b5f84)
-[![AWS Certified Cloud Practitioner, earned 2022](https://img.shields.io/badge/AWS_Cloud_Practitioner-earned_2022-b7791f?style=flat-square&labelColor=131b24)](https://www.credly.com/badges/3998f866-79d5-4348-9bf8-2d631403e681)
-[![Red Hat Ansible Automation Ascend, earned 2022](https://img.shields.io/badge/Red_Hat_Ansible_Ascend-earned_2022-c9503d?style=flat-square&labelColor=131b24)](https://www.linkedin.com/posts/piyushv080_ansible-automation-platform-activity-6976056795127525378-F0hi)
+<sub>Select a badge to see its record.</sub>
 
 </div>
+
+<br/>
 
 <div align="center">
 
