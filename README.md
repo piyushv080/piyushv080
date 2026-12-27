@@ -1,119 +1,107 @@
 <div align="center">
 
-# Piyush Verma
+<img width="100%" alt="Piyush Verma, Infrastructure and Platform Automation Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=220&section=header&text=Piyush%20Verma&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Infrastructure%20and%20Platform%20Automation%20Engineer&descSize=20&descAlignY=58" />
 
-### Infrastructure Automation Developer
+<img alt="ServiceNow and Ansible, connected end to end" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=50&lines=ServiceNow+%2B+Ansible%2C+connected+end+to+end;From+catalog+request+to+closed+change;Self-healing+infrastructure+on+Linux+and+Windows;Automation+with+approvals+and+an+audit+trail" />
 
-**Ansible · ServiceNow · GitHub Actions · Python · AWS**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge)](https://linkedin.com/in/piyushv080)
+[![Email](https://img.shields.io/badge/Email-0891b2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:piyushv080@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-piyushv080.github.io-818cf8?style=for-the-badge&labelColor=0d1117)](https://piyushv080.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-piyushv080-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/piyushv080)
-[![GitHub](https://img.shields.io/badge/GitHub-piyushv080-333?style=for-the-badge&logo=github&logoColor=white)](https://github.com/piyushv080)
-[![Email](https://img.shields.io/badge/Email-piyushv080@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:piyushv080@gmail.com)
-
----
-
-> *"I build the automation layer between infrastructure and ITSM —*
-> *so engineers ship faster and ops teams sleep better."*
-
-**5+ years** delivering production automation for Fortune 500 enterprises in pharma, healthcare, and telecom — in **GxP/SOX-regulated environments.**
-
-![Years](https://img.shields.io/badge/Experience-5%2B_Years-34d399?style=flat-square) ![Servers](https://img.shields.io/badge/Servers_Automated-500%2B-38bdf8?style=flat-square) ![Overhead](https://img.shields.io/badge/Overhead_Reduced-40%25-a78bfa?style=flat-square) ![Deploy](https://img.shields.io/badge/Deploy_Success-85%25-818cf8?style=flat-square)
+<table>
+<tr>
+<td align="center" width="25%"><h3>5+ years</h3>in infrastructure automation</td>
+<td align="center" width="25%"><h3>500+ servers</h3>in an automated estate</td>
+<td align="center" width="25%"><h3>5 engineers</h3>led as Tech Lead</td>
+<td align="center" width="25%"><h3>30+ hours</h3>of manual work saved a week</td>
+</tr>
+</table>
 
 </div>
 
----
+## 👋 About me
 
-## 🚀 What I Specialize In
+I build the automation layer between infrastructure and ITSM, so a request raised in **ServiceNow** is approved, executed by **Ansible** and closed with a full audit trail.
 
-### 🔗 Ansible ↔ ServiceNow Integration
-End-to-end automation connecting ServiceNow ITSM with Ansible execution — catalog item triggers, CMDB writeback, change lifecycle automation. No manual handoffs. Full audit trail.
+I've delivered this for pharma, healthcare, retail and telecom, including **GxP and SOX regulated** environments.
 
-### ☁️ Cloud Infrastructure Automation
-Agent deployment, post-migration cleanup, and server provisioning across Linux and Windows at scale — triggered by ITSM, orchestrated through CI/CD pipelines.
+```yaml
+name: Piyush Verma
+role: Infrastructure Automation Developer
+location: Hyderabad, India
+focus: [ServiceNow, Ansible AAP/AWX, AWS, GitHub Actions]
+certified: [ServiceNow CSA, ServiceNow CAD]
+exploring: [ServiceNow Fluent SDK, agentic AI for IT operations]
+```
 
-### 🛡️ Security & Compliance Automation
-GxP/SOX-compliant pipelines: `GitHub → JFrog Artifactory → AAP`. CyberArk credential retrieval. Zero hardcoded secrets.
+## ⚡ How I automate
 
-### 🤖 ITSM Intelligence & Self-Healing
-Event-Driven Ansible for auto-remediation. ServiceNow bots for recurring incident detection. Monitoring blackout coordination between change records and observability platforms.
+```mermaid
+flowchart LR
+    A[ServiceNow<br/>catalog request] --> B[Flow Designer<br/>approval]
+    B --> C[Ansible<br/>AAP / AWX]
+    V[CyberArk<br/>credentials] -.-> C
+    G[GitHub Actions<br/>and Artifactory] -.->|tested content| C
+    C --> D[Linux, Windows<br/>and cloud]
+    D --> E[Results and close notes<br/>back to ServiceNow]
 
-### 📊 CMDB Health & Data Foundation
-Completeness, Compliance, Correctness scorecards. Desired state auditing. Orphan/duplicate CI remediation. CSDM alignment for service mapping.
+    classDef snow fill:#065f46,stroke:#34d399,color:#ffffff
+    classDef run fill:#1d4ed8,stroke:#93c5fd,color:#ffffff
+    classDef support fill:#334155,stroke:#94a3b8,color:#ffffff
+    class A,B,E snow
+    class C,D run
+    class V,G support
+```
 
----
-
-## 🛠️ Core Stack
-
-| Layer | Technologies |
-|---|---|
-| ⚙️ **Ansible** | AAP · AWX · EDA · Roles · Collections |
-| 🎫 **ServiceNow** | Flow Designer · Integration Hub · CMDB · ITSM |
-| 🐙 **GitHub Actions** | CI/CD · IaC Pipelines · Approval Gates |
-| 🐍 **Python** | REST APIs · ServiceNow Table API · Scripting |
-| 💻 **PowerShell / Bash** | Windows & Linux System Automation |
-| ☁️ **AWS** | EC2 · S3 · IAM · Lambda · CloudWatch · MGN |
-| 🔐 **CyberArk** | Vault Integration · Credential Retrieval |
-| 🏗️ **Terraform** | IaC Modules · Cloud Provisioning |
-
----
-
-## ⚡ Automation Pipeline Pattern
-🎫 ServiceNow Catalog Item (self-service trigger) ↓ ⚡ Flow Designer / Integration Hub ↓ 🐙 GitHub Actions ↓ 📦 JFrog Artifactory (artifact promotion) ↓ 🔧 Ansible AAP / AWX (execution) ↓ 🖥️ Target Infrastructure (Linux / Windows / Cloud) ↓ 📊 CMDB Update + Change Request Closure
-
-
-> ✅ GxP/SOX compliant · ✅ Full audit trail · ✅ Used in regulated production environments
-
----
-
-## 📁 Featured Repositories
-
-| Repository | Description |
-|---|---|
-| [`snow-ansible-integration`](https://github.com/piyushv080) | 🔗 ServiceNow catalog → AAP trigger → CMDB writeback |
-| [`python_practice`](https://github.com/piyushv080) | 🐍 Query ServiceNow CMDB → generate Ansible dynamic inventory |
-| [`PowerShell_Advanced_Script`](https://github.com/piyushv080) | 💻 Incident & health-check automation → deploy → auto-close |
-| [`ansible-playbooks-development`](https://github.com/piyushv080) | ⚙️ Reusable idempotent Ansible roles for server operations |
-
-> 🔒 All repositories use **personal ServiceNow developer instances** and anonymized dummy infrastructure. No proprietary data.
-
----
-
-## 💼 Experience
-
-| 🏢 Company | 🎯 Role | 📅 Period |
-|---|---|---|
-| **Sanofi** | Infrastructure Automation Developer · CoE | 2025 → Present |
-| **Cognizant** | Tech Lead · 5-Engineer Automation Team | 2024 → 2025 |
-| **HCLTech** | Senior Engineer · Cloud Autonomics CoE | 2021 → 2024 |
-
-**🌍 Clients served:** Clario · Medtronic · Lululemon · Zoetis · Proximus
-
----
-
-## 🏅 Certifications
-
-| Issuer | Credentials |
-|---|---|
-| 🎫 **ServiceNow** | CSA · CAD · Integration Hub · Flow Designer · CMDB Health · Predictive Intelligence |
-| 🔴 **Red Hat** | Ansible Automation Ascend Certified |
-| ☁️ **AWS** | Certified Cloud Practitioner |
-
----
-
-## ✍️ I Write About
-
-- 🔗 Ansible + ServiceNow integration patterns
-- 🛡️ GxP/SOX-compliant automation pipelines
-- 📊 CMDB health and data quality
-- ⚙️ Infrastructure automation at enterprise scale
-
-**👉 Follow on LinkedIn → [linkedin.com/in/piyushv080](https://linkedin.com/in/piyushv080)**
-
----
+## 🛠️ Tech stack
 
 <div align="center">
 
-*🔒 All code in this GitHub account is written independently on personal development environments. No proprietary or employer code is published here.*
+<img alt="Ansible, AWS, Azure, Kubernetes, Docker, Terraform, Python, PowerShell, Bash, JavaScript, TypeScript, FastAPI, GitHub Actions, GitLab, Linux, Red Hat, Nginx, PostgreSQL" src="https://skillicons.dev/icons?i=ansible,aws,azure,kubernetes,docker,terraform,python,powershell,bash,js,ts,fastapi,githubactions,gitlab,linux,redhat,nginx,postgres&perline=9" />
+
+</div>
+
+| Area | What I work with |
+|---|---|
+| **ServiceNow** | Flow Designer, IntegrationHub, Service Catalog, MID Server, CMDB, Fluent SDK |
+| **Ansible** | AAP, AWX, roles, collections, dynamic inventory, execution environments |
+| **Cloud** | AWS (EC2, S3, IAM, STS, MGN), Azure, Entra ID, Oracle Cloud |
+| **Delivery and security** | GitHub Actions, GitLab CI/CD, JFrog Artifactory, CyberArk |
+| **Scripting** | Python, PowerShell, Bash, JavaScript, REST APIs |
+
+## 🚀 Featured repositories
+
+| Repository | What it covers |
+|---|---|
+| [**servicenow-platform-automation**](https://github.com/piyushv080/servicenow-platform-automation) | ServiceNow automation with Ansible and GitHub Actions: CMDB, incidents and update sets |
+| [**devops-platform-engineering-portfolio**](https://github.com/piyushv080/devops-platform-engineering-portfolio) | Hands-on projects in infrastructure automation, observability and ITSM integration |
+| [**snowflake-platform-automation**](https://github.com/piyushv080/snowflake-platform-automation) | Ansible/AWX automation for Snowflake, with AI-assisted diagnosis and human-approved simulated remediation (in development) |
+| [**ansible-playbooks-development**](https://github.com/piyushv080/ansible-playbooks-development) | My Ansible practice lab, from YAML basics to server playbooks |
+| [**PowerShell_Advanced_Script**](https://github.com/piyushv080/PowerShell_Advanced_Script) | PowerShell for health checks, ServiceNow incidents over REST, SQL, vCenter and Excel reports |
+
+## 💼 Experience
+
+| Company | Role | Period |
+|---|---|---|
+| **Sanofi** | Infrastructure Automation Developer, Automation CoE | 2025 to present |
+| **Cognizant** | Tech Lead, Automation Professional Services | 2024 to 2025 |
+| **HCLTech** | Senior Analyst, Cloud Autonomics CoE | 2021 to 2024 |
+
+<details>
+<summary><b>🏅 Certifications</b></summary>
+<br/>
+
+| Issuer | Credentials |
+|---|---|
+| **ServiceNow** | CSA, CAD, IntegrationHub, Flow Designer, CMDB Health, Predictive Intelligence |
+| **Red Hat** | Ansible Automation Ascend |
+| **AWS** | Certified Cloud Practitioner |
+
+</details>
+
+<div align="center">
+
+<sub>All code here is written independently in personal development environments. No employer or client code is published.</sub>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=100&section=footer" />
 
 </div>
